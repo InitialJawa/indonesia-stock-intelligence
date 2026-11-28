@@ -367,8 +367,8 @@
       "roe": 0.08073,
       "der": 26.176,
       "net_margin": 0.0,
-      "operating_margin": 0.12420999,
-      "free_cash_flow": -216672992.0,
+      "operating_margin": 0.124189995,
+      "free_cash_flow": -177853616.0,
       "revenue_growth": 0.04786990411526203,
       "earnings_growth": 0.18609419932890783
     },
@@ -614,7 +614,7 @@
   {
     "ticker": "GGRM.JK",
     "fundamentals": {
-      "pe": 6.2306743,
+      "pe": 6.23065,
       "pb": 0.47258076,
       "roe": 0.07791,
       "der": 0.0,
@@ -830,7 +830,7 @@
   {
     "ticker": "ITMG.JK",
     "fundamentals": {
-      "pe": 7.2178307,
+      "pe": 7.2178097,
       "pb": 14028.169,
       "roe": 0.1195,
       "der": 6.527,
@@ -1028,7 +1028,7 @@
   {
     "ticker": "MIKA.JK",
     "fundamentals": {
-      "pe": 14.449185,
+      "pe": 14.40031,
       "pb": 2.686151,
       "roe": 0.18358,
       "der": 0.105,
@@ -1040,7 +1040,7 @@
     },
     "quality": 11.01,
     "growth": 14.59,
-    "value": 22.07,
+    "value": 22.09,
     "momentum": 0.0
   },
   {
@@ -1244,7 +1244,7 @@
   {
     "ticker": "SIDO.JK",
     "fundamentals": {
-      "pe": 9.674633,
+      "pe": 9.733488,
       "pb": 3.0211754,
       "roe": 0.30795,
       "der": 0.204,
@@ -1256,7 +1256,7 @@
     },
     "quality": 18.48,
     "growth": 4.53,
-    "value": 21.72,
+    "value": 21.69,
     "momentum": 0.0
   },
   {

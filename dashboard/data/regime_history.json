@@ -1,5 +1,13 @@
 [
   {
+    "date": "2026-11-30",
+    "regime": "NETRAL",
+    "action": "TUNGGU",
+    "ihsg_close": 5338.46,
+    "change_pct": 1.84,
+    "note": "IHSG 5338 (menguat moderat, +1.84%); score gap 41 (sangat timpang); 7/5 saham >60"
+  },
+  {
     "date": "2026-11-29",
     "regime": "NETRAL",
     "action": "TUNGGU",
@@ -230,13 +238,5 @@
     "ihsg_close": 5282.31,
     "change_pct": 0.31,
     "note": "IHSG 5282 (menguat terbatas, +0.31%); score gap 41 (sangat timpang); 7/5 saham >60"
-  },
-  {
-    "date": "2026-10-27",
-    "regime": "NETRAL",
-    "action": "TUNGGU",
-    "ihsg_close": 5266.13,
-    "change_pct": -1.99,
-    "note": "IHSG 5266 (melemah moderat, -1.99%); score gap 41 (sangat timpang); 7/5 saham >60"
   }
 ]

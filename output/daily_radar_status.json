@@ -1,21 +1,21 @@
 {
-    "last_update": "2026-11-29 18:08",
+    "last_update": "2026-11-30 22:51",
     "status": "WARNING",
     "market_health": 30,
-    "opportunity": 20,
+    "opportunity": 40,
     "risk": 80,
-    "confidence": 15,
+    "confidence": 25,
     "capital_deployment": 10,
     "action": "WAIT",
-    "rationale": "Divergensi pasar tinggi dengan score_gap 40.6 yang stabil 5 hari terakhir, menunjukkan kekuatan terpusat. Partisipasi pasar sangat lemah; hanya 1 saham di atas 70, sementara 7 di bawah 40. Likuiditas menjadi perhatian utama: top5_turnover 0 dan 4 dari 5 saham watchlist bervolume sepi, konsisten selama 5 hari. Ini menghambat peluang dan meningkatkan risiko eksekusi. Meskipun faktor Growth kuat, Quality adalah yang terlemah. Dengan risiko likuiditas tinggi, breadth buruk, dan tidak ada perbaikan, perlindungan modal adalah prioritas. Disarankan untuk menunggu.",
-    "detail_message": "Divergensi pasar tinggi dengan score_gap 40.6 yang stabil 5 hari terakhir, menunjukkan kekuatan terpusat. Partisipasi pasar sangat lemah; hanya 1 saham di atas 70, sementara 7 di bawah 40. Likuiditas menjadi perhatian utama: top5_turnover 0 dan 4 dari 5 saham watchlist bervolume sepi, konsisten selama 5 hari. Ini menghambat peluang dan meningkatkan risiko eksekusi. Meskipun faktor Growth kuat, Quality adalah yang terlemah. Dengan risiko likuiditas tinggi, breadth buruk, dan tidak ada perbaikan, perlindungan modal adalah prioritas. Disarankan untuk menunggu.",
+    "rationale": "Probabilitas risiko saat ini tinggi. Score gap yang lebar (40.6) dan terus memburuk (+6 dalam 5 hari) menunjukkan divergensi pasar yang signifikan. Breadth pasar sangat buruk, dengan hanya 1 saham di atas 70 dan 7 di bawah 40, mengindikasikan kekuatan yang tidak merata dan risiko konsentrasi. Meskipun ada lonjakan volume pada 2 saham watchlist hari ini setelah 4 hari sepi, ini bisa menjadi sinyal volatilitas. Faktor Growth dominan, namun kelemahan pada Quality meningkatkan kekhawatiran fundamental. Dengan fokus perlindungan modal, menunggu adalah langkah paling bijak.",
+    "detail_message": "Probabilitas risiko saat ini tinggi. Score gap yang lebar (40.6) dan terus memburuk (+6 dalam 5 hari) menunjukkan divergensi pasar yang signifikan. Breadth pasar sangat buruk, dengan hanya 1 saham di atas 70 dan 7 di bawah 40, mengindikasikan kekuatan yang tidak merata dan risiko konsentrasi. Meskipun ada lonjakan volume pada 2 saham watchlist hari ini setelah 4 hari sepi, ini bisa menjadi sinyal volatilitas. Faktor Growth dominan, namun kelemahan pada Quality meningkatkan kekhawatiran fundamental. Dengan fokus perlindungan modal, menunggu adalah langkah paling bijak.",
     "anomalies": [],
     "radar_context": {
         "production_config": "Config F",
         "top5_avg_score": 66.8,
         "bot5_avg_score": 26.2,
         "score_gap": 40.6,
-        "score_gap_5d_change": 0,
+        "score_gap_5d_change": 6,
         "breadth_above_70": 1,
         "breadth_above_60": 7,
         "breadth_below_40": 7,
@@ -27,10 +27,10 @@
         "watchlist_count": 5
     },
     "volume_details": [
-        "PTBA.JK: Volume 0.5x (Sepi)",
-        "BBNI.JK: Volume 0.3x (Sepi)",
-        "INDF.JK: Volume 1.3x (Wajar)",
-        "ASII.JK: Volume 0.5x (Sepi)",
-        "ITMG.JK: Volume 0.5x (Sepi)"
+        "PTBA.JK: Volume 1.2x (Wajar)",
+        "BBNI.JK: Volume 2.5x (Volume Lonjakan)",
+        "INDF.JK: Volume 2.2x (Volume Lonjakan)",
+        "ASII.JK: Volume 1.5x (Wajar)",
+        "ITMG.JK: Volume 1.5x (Wajar)"
     ]
 }

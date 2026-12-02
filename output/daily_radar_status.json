@@ -1,21 +1,21 @@
 {
-    "last_update": "2026-11-30 22:51",
-    "status": "WARNING",
-    "market_health": 30,
-    "opportunity": 40,
-    "risk": 80,
-    "confidence": 25,
-    "capital_deployment": 10,
-    "action": "WAIT",
-    "rationale": "Probabilitas risiko saat ini tinggi. Score gap yang lebar (40.6) dan terus memburuk (+6 dalam 5 hari) menunjukkan divergensi pasar yang signifikan. Breadth pasar sangat buruk, dengan hanya 1 saham di atas 70 dan 7 di bawah 40, mengindikasikan kekuatan yang tidak merata dan risiko konsentrasi. Meskipun ada lonjakan volume pada 2 saham watchlist hari ini setelah 4 hari sepi, ini bisa menjadi sinyal volatilitas. Faktor Growth dominan, namun kelemahan pada Quality meningkatkan kekhawatiran fundamental. Dengan fokus perlindungan modal, menunggu adalah langkah paling bijak.",
-    "detail_message": "Probabilitas risiko saat ini tinggi. Score gap yang lebar (40.6) dan terus memburuk (+6 dalam 5 hari) menunjukkan divergensi pasar yang signifikan. Breadth pasar sangat buruk, dengan hanya 1 saham di atas 70 dan 7 di bawah 40, mengindikasikan kekuatan yang tidak merata dan risiko konsentrasi. Meskipun ada lonjakan volume pada 2 saham watchlist hari ini setelah 4 hari sepi, ini bisa menjadi sinyal volatilitas. Faktor Growth dominan, namun kelemahan pada Quality meningkatkan kekhawatiran fundamental. Dengan fokus perlindungan modal, menunggu adalah langkah paling bijak.",
+    "last_update": "2026-12-02 07:12",
+    "status": "SAFE",
+    "market_health": 65,
+    "opportunity": 60,
+    "risk": 45,
+    "confidence": 68,
+    "capital_deployment": 40,
+    "action": "HOLD",
+    "rationale": "Score gap tetap lebar di 40.6 dengan breadth lemah (hanya 1 saham di atas 70 dan 7 saham di bawah 40). Faktor Growth mendominasi (80.0) namun Quality tertinggal di 60.0. Volume 4 dari 5 saham watchlist terpantau sepi (0.4x-0.6x), menunjukkan minimnya partisipasi likuiditas baru pasca lonjakan semu beberapa hari lalu. Belum ada urgensi menambah modal baru. Pertahankan posisi eksisting, tunggu konfirmasi volume riil.",
+    "detail_message": "Score gap tetap lebar di 40.6 dengan breadth lemah (hanya 1 saham di atas 70 dan 7 saham di bawah 40). Faktor Growth mendominasi (80.0) namun Quality tertinggal di 60.0. Volume 4 dari 5 saham watchlist terpantau sepi (0.4x-0.6x), menunjukkan minimnya partisipasi likuiditas baru pasca lonjakan semu beberapa hari lalu. Belum ada urgensi menambah modal baru. Pertahankan posisi eksisting, tunggu konfirmasi volume riil.",
     "anomalies": [],
     "radar_context": {
         "production_config": "Config F",
         "top5_avg_score": 66.8,
         "bot5_avg_score": 26.2,
         "score_gap": 40.6,
-        "score_gap_5d_change": 6,
+        "score_gap_5d_change": 0,
         "breadth_above_70": 1,
         "breadth_above_60": 7,
         "breadth_below_40": 7,
@@ -27,10 +27,10 @@
         "watchlist_count": 5
     },
     "volume_details": [
-        "PTBA.JK: Volume 1.2x (Wajar)",
-        "BBNI.JK: Volume 2.5x (Volume Lonjakan)",
-        "INDF.JK: Volume 2.2x (Volume Lonjakan)",
-        "ASII.JK: Volume 1.5x (Wajar)",
-        "ITMG.JK: Volume 1.5x (Wajar)"
+        "PTBA.JK: Volume 1.1x (Wajar)",
+        "BBNI.JK: Volume 0.4x (Sepi)",
+        "INDF.JK: Volume 0.6x (Sepi)",
+        "ASII.JK: Volume 0.4x (Sepi)",
+        "ITMG.JK: Volume 0.4x (Sepi)"
     ]
 }

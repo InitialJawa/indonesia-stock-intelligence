@@ -2,7 +2,7 @@
   {
     "ticker": "AADI.JK",
     "fundamentals": {
-      "pe": 4.890132,
+      "pe": 5.2464514,
       "pb": 20389.344,
       "roe": 0.23995,
       "der": 26.199,
@@ -14,13 +14,13 @@
     },
     "quality": 14.4,
     "growth": -22.46,
-    "value": 10.23,
+    "value": 9.53,
     "momentum": 0.0
   },
   {
     "ticker": "ACES.JK",
     "fundamentals": {
-      "pe": 7.843137,
+      "pe": 7.79896,
       "pb": 0.9368925,
       "roe": 0.12173,
       "der": 14.092,
@@ -32,7 +32,7 @@
     },
     "quality": 7.3,
     "growth": -12.19,
-    "value": 59.74,
+    "value": 59.78,
     "momentum": 0.0
   },
   {
@@ -56,7 +56,7 @@
   {
     "ticker": "ADRO.JK",
     "fundamentals": {
-      "pe": 6.559362,
+      "pe": 6.231426,
       "pb": 14857.144,
       "roe": 0.14187999,
       "der": 32.56,
@@ -68,13 +68,13 @@
     },
     "quality": 8.51,
     "growth": -38.71,
-    "value": 7.63,
+    "value": 8.03,
     "momentum": 0.0
   },
   {
     "ticker": "AKRA.JK",
     "fundamentals": {
-      "pe": 8.4455,
+      "pe": 8.346918,
       "pb": 2.0169709,
       "roe": 0.22207001,
       "der": 29.874,
@@ -86,7 +86,7 @@
     },
     "quality": 13.32,
     "growth": 14.97,
-    "value": 30.71,
+    "value": 30.78,
     "momentum": 0.0
   },
   {
@@ -110,7 +110,7 @@
   {
     "ticker": "AMRT.JK",
     "fundamentals": {
-      "pe": 12.566687,
+      "pe": 12.508851,
       "pb": 2.3966446,
       "roe": 0.19354999,
       "der": 10.139,
@@ -122,13 +122,13 @@
     },
     "quality": 11.61,
     "growth": 7.77,
-    "value": 24.84,
+    "value": 24.86,
     "momentum": 0.0
   },
   {
     "ticker": "ANTM.JK",
     "fundamentals": {
-      "pe": 7.3983064,
+      "pe": 7.4784017,
       "pb": 1.6782824,
       "roe": 0.28695,
       "der": 15.979,
@@ -140,13 +140,13 @@
     },
     "quality": 17.22,
     "growth": 59.99,
-    "value": 36.55,
+    "value": 36.48,
     "momentum": 0.0
   },
   {
     "ticker": "ARTO.JK",
     "fundamentals": {
-      "pe": 19.513067,
+      "pe": 20.589348,
       "pb": 0.82663304,
       "roe": 0.04196,
       "der": 0.0,
@@ -158,13 +158,13 @@
     },
     "quality": 2.52,
     "growth": 89.94,
-    "value": 63.05,
+    "value": 62.91,
     "momentum": 0.0
   },
   {
     "ticker": "ASII.JK",
     "fundamentals": {
-      "pe": 7.8120713,
+      "pe": 7.640751,
       "pb": 0.95009005,
       "roe": 0.11630999,
       "der": 39.482,
@@ -176,13 +176,13 @@
     },
     "quality": 6.98,
     "growth": -2.44,
-    "value": 59.03,
+    "value": 59.17,
     "momentum": 0.0
   },
   {
     "ticker": "BBCA.JK",
     "fundamentals": {
-      "pe": 13.107005,
+      "pe": 12.468828,
       "pb": 2.6439078,
       "roe": 0.21199,
       "der": 0.0,
@@ -194,13 +194,13 @@
     },
     "quality": 12.72,
     "growth": 5.0,
-    "value": 22.73,
+    "value": 22.92,
     "momentum": 0.0
   },
   {
     "ticker": "BBNI.JK",
     "fundamentals": {
-      "pe": 6.48957,
+      "pe": 6.453901,
       "pb": 0.79859006,
       "roe": 0.1216,
       "der": 0.0,
@@ -212,13 +212,13 @@
     },
     "quality": 7.3,
     "growth": -1.93,
-    "value": 70.32,
+    "value": 70.36,
     "momentum": 0.0
   },
   {
     "ticker": "BBRI.JK",
     "fundamentals": {
-      "pe": 7.4176874,
+      "pe": 7.3459716,
       "pb": 1.3784168,
       "roe": 0.18742001,
       "der": 0.0,
@@ -230,14 +230,14 @@
     },
     "quality": 11.25,
     "growth": 1.27,
-    "value": 43.01,
+    "value": 43.08,
     "momentum": 0.0
   },
   {
     "ticker": "BBTN.JK",
     "fundamentals": {
-      "pe": 3.5297024,
-      "pb": 0.37002775,
+      "pe": 3.3557048,
+      "pb": 0.37367615,
       "roe": 0.11066,
       "der": 0.0,
       "net_margin": 0.0,
@@ -248,7 +248,7 @@
     },
     "quality": 6.64,
     "growth": 30.69,
-    "value": 149.29,
+    "value": 148.71,
     "momentum": 0.0
   },
   {
@@ -290,7 +290,7 @@
   {
     "ticker": "BRMS.JK",
     "fundamentals": {
-      "pe": 68.75,
+      "pe": 71.461716,
       "pb": 34222.223,
       "roe": 0.035150003,
       "der": 29.049,
@@ -302,7 +302,7 @@
     },
     "quality": 2.11,
     "growth": 79.25,
-    "value": 0.73,
+    "value": 0.7,
     "momentum": 0.0
   },
   {
@@ -326,7 +326,7 @@
   {
     "ticker": "BSDE.JK",
     "fundamentals": {
-      "pe": 4.21286,
+      "pe": 4.3137255,
       "pb": 0.19358519,
       "roe": 0.04552,
       "der": 34.199,
@@ -338,7 +338,7 @@
     },
     "quality": 2.73,
     "growth": -24.46,
-    "value": 270.15,
+    "value": 269.88,
     "momentum": 0.0
   },
   {
@@ -362,8 +362,8 @@
   {
     "ticker": "BUMI.JK",
     "fundamentals": {
-      "pe": 26.401445,
-      "pb": 36500.0,
+      "pe": 15.682061,
+      "pb": 29200.0,
       "roe": 0.08073,
       "der": 26.176,
       "net_margin": 0.0,
@@ -374,13 +374,13 @@
     },
     "quality": 4.84,
     "growth": 11.7,
-    "value": 1.9,
+    "value": 3.19,
     "momentum": 0.0
   },
   {
     "ticker": "CBDK.JK",
     "fundamentals": {
-      "pe": 7.4142723,
+      "pe": 7.5678744,
       "pb": 1.2664981,
       "roe": 0.14809,
       "der": 1.471,
@@ -392,7 +392,7 @@
     },
     "quality": 8.89,
     "growth": 29.42,
-    "value": 46.22,
+    "value": 46.09,
     "momentum": 0.0
   },
   {
@@ -434,7 +434,7 @@
   {
     "ticker": "CTRA.JK",
     "fundamentals": {
-      "pe": 3.6692874,
+      "pe": 3.6377952,
       "pb": 0.34637174,
       "roe": 0.09352,
       "der": 29.262,
@@ -446,13 +446,13 @@
     },
     "quality": 5.61,
     "growth": 19.01,
-    "value": 157.98,
+    "value": 158.1,
     "momentum": 0.0
   },
   {
     "ticker": "CUAN.JK",
     "fundamentals": {
-      "pe": 26.713285,
+      "pe": 26.844696,
       "pb": 127333.336,
       "roe": 0.30101,
       "der": 205.075,
@@ -464,13 +464,13 @@
     },
     "quality": 18.06,
     "growth": 17.66,
-    "value": 1.87,
+    "value": 1.86,
     "momentum": 0.0
   },
   {
     "ticker": "DEWA.JK",
     "fundamentals": {
-      "pe": 2.3362832,
+      "pe": 2.1044242,
       "pb": 1.2488351,
       "roe": 0.70732003,
       "der": 75.857,
@@ -482,7 +482,7 @@
     },
     "quality": 42.44,
     "growth": 3851.84,
-    "value": 61.44,
+    "value": 63.8,
     "momentum": 0.0
   },
   {
@@ -524,7 +524,7 @@
   {
     "ticker": "EMTK.JK",
     "fundamentals": {
-      "pe": 183.33334,
+      "pe": 170.2381,
       "pb": 0.46256015,
       "roe": 0.0103400005,
       "der": 7.075,
@@ -536,7 +536,7 @@
     },
     "quality": 0.62,
     "growth": 209.02,
-    "value": 108.37,
+    "value": 108.39,
     "momentum": 0.0
   },
   {
@@ -560,7 +560,7 @@
   {
     "ticker": "ERAA.JK",
     "fundamentals": {
-      "pe": 5.212096,
+      "pe": 5.3157897,
       "pb": 0.7989217,
       "roe": 0.16479,
       "der": 73.726,
@@ -572,7 +572,7 @@
     },
     "quality": 9.89,
     "growth": 16.59,
-    "value": 72.18,
+    "value": 71.99,
     "momentum": 0.0
   },
   {
@@ -614,7 +614,7 @@
   {
     "ticker": "GGRM.JK",
     "fundamentals": {
-      "pe": 6.720735,
+      "pe": 6.8788433,
       "pb": 0.5217468,
       "roe": 0.07791,
       "der": 0.0,
@@ -626,7 +626,7 @@
     },
     "quality": 4.67,
     "growth": 24.64,
-    "value": 103.27,
+    "value": 103.1,
     "momentum": 0.0
   },
   {
@@ -650,7 +650,7 @@
   {
     "ticker": "HEAL.JK",
     "fundamentals": {
-      "pe": 18.821604,
+      "pe": 18.744905,
       "pb": 1.254021,
       "roe": 0.0682,
       "der": 50.444,
@@ -662,13 +662,13 @@
     },
     "quality": 4.09,
     "growth": -6.83,
-    "value": 42.53,
+    "value": 42.54,
     "momentum": 0.0
   },
   {
     "ticker": "HRTA.JK",
     "fundamentals": {
-      "pe": 4.741181,
+      "pe": 4.6719193,
       "pb": 1.5685484,
       "roe": 0.3847,
       "der": 104.937,
@@ -680,7 +680,7 @@
     },
     "quality": 23.08,
     "growth": 132.84,
-    "value": 42.42,
+    "value": 42.58,
     "momentum": 0.0
   },
   {
@@ -722,7 +722,7 @@
   {
     "ticker": "INCO.JK",
     "fundamentals": {
-      "pe": 12.78523,
+      "pe": 13.13388,
       "pb": 13443.224,
       "roe": 0.06067,
       "der": 6.607,
@@ -734,7 +734,7 @@
     },
     "quality": 3.64,
     "growth": 17.94,
-    "value": 3.91,
+    "value": 3.81,
     "momentum": 0.0
   },
   {
@@ -758,7 +758,7 @@
   {
     "ticker": "INDY.JK",
     "fundamentals": {
-      "pe": 18.878717,
+      "pe": 19.336693,
       "pb": 7051.282,
       "roe": 0.04053,
       "der": 93.194,
@@ -770,13 +770,13 @@
     },
     "quality": 2.43,
     "growth": -28.61,
-    "value": 2.66,
+    "value": 2.59,
     "momentum": 0.0
   },
   {
     "ticker": "INKP.JK",
     "fundamentals": {
-      "pe": 3.389573,
+      "pe": 3.3760242,
       "pb": 4695.718,
       "roe": 0.083900005,
       "der": 72.964,
@@ -788,13 +788,13 @@
     },
     "quality": 5.03,
     "growth": 3.04,
-    "value": 14.76,
+    "value": 14.82,
     "momentum": 0.0
   },
   {
     "ticker": "INTP.JK",
     "fundamentals": {
-      "pe": 8.235664,
+      "pe": 8.334883,
       "pb": 0.902903,
       "roe": 0.11088,
       "der": 11.325,
@@ -806,7 +806,7 @@
     },
     "quality": 6.65,
     "growth": 3.79,
-    "value": 61.45,
+    "value": 61.38,
     "momentum": 0.0
   },
   {
@@ -830,7 +830,7 @@
   {
     "ticker": "ITMG.JK",
     "fundamentals": {
-      "pe": 7.232303,
+      "pe": 7.232324,
       "pb": 14056.338,
       "roe": 0.1195,
       "der": 6.527,
@@ -848,7 +848,7 @@
   {
     "ticker": "JPFA.JK",
     "fundamentals": {
-      "pe": 3.4620378,
+      "pe": 3.4860919,
       "pb": 0.7840784,
       "roe": 0.25112,
       "der": 83.996,
@@ -860,7 +860,7 @@
     },
     "quality": 15.07,
     "growth": 20.72,
-    "value": 78.21,
+    "value": 78.11,
     "momentum": 0.0
   },
   {
@@ -956,7 +956,7 @@
   {
     "ticker": "MAPI.JK",
     "fundamentals": {
-      "pe": 6.651814,
+      "pe": 6.7489023,
       "pb": 1.0956773,
       "roe": 0.17667,
       "der": 44.339,
@@ -968,13 +968,13 @@
     },
     "quality": 10.6,
     "growth": 19.72,
-    "value": 53.15,
+    "value": 53.04,
     "momentum": 0.0
   },
   {
     "ticker": "MBMA.JK",
     "fundamentals": {
-      "pe": 32.427986,
+      "pe": 16.3147,
       "pb": 24624.998,
       "roe": 0.13987,
       "der": 45.852,
@@ -986,7 +986,7 @@
     },
     "quality": 8.39,
     "growth": 3.77,
-    "value": 1.54,
+    "value": 3.07,
     "momentum": 0.0
   },
   {
@@ -1028,7 +1028,7 @@
   {
     "ticker": "MIKA.JK",
     "fundamentals": {
-      "pe": 14.203985,
+      "pe": 13.9643135,
       "pb": 2.5960119,
       "roe": 0.18358,
       "der": 0.105,
@@ -1040,13 +1040,13 @@
     },
     "quality": 11.01,
     "growth": 14.59,
-    "value": 22.78,
+    "value": 22.84,
     "momentum": 0.0
   },
   {
     "ticker": "MYOR.JK",
     "fundamentals": {
-      "pe": 9.441786,
+      "pe": 9.59668,
       "pb": 1.7265193,
       "roe": 0.19018,
       "der": 24.796,
@@ -1058,7 +1058,7 @@
     },
     "quality": 11.41,
     "growth": 1.36,
-    "value": 34.26,
+    "value": 34.17,
     "momentum": 0.0
   },
   {
@@ -1100,7 +1100,7 @@
   {
     "ticker": "PGEO.JK",
     "fundamentals": {
-      "pe": 13.501003,
+      "pe": 13.348588,
       "pb": 17857.143,
       "roe": 0.078839995,
       "der": 36.443,
@@ -1112,7 +1112,7 @@
     },
     "quality": 4.73,
     "growth": -3.96,
-    "value": 3.71,
+    "value": 3.75,
     "momentum": 0.0
   },
   {
@@ -1136,7 +1136,7 @@
   {
     "ticker": "PTBA.JK",
     "fundamentals": {
-      "pe": 6.0283484,
+      "pe": 6.124031,
       "pb": 1.3419541,
       "roe": 0.24898,
       "der": 17.226,
@@ -1148,13 +1148,13 @@
     },
     "quality": 14.94,
     "growth": -21.43,
-    "value": 45.55,
+    "value": 45.42,
     "momentum": 0.0
   },
   {
     "ticker": "PTRO.JK",
     "fundamentals": {
-      "pe": 41.879467,
+      "pe": 47.03633,
       "pb": 91111.11,
       "roe": 0.11533,
       "der": 258.845,
@@ -1166,13 +1166,13 @@
     },
     "quality": 6.92,
     "growth": 112.67,
-    "value": 1.19,
+    "value": 1.06,
     "momentum": 0.0
   },
   {
     "ticker": "PWON.JK",
     "fundamentals": {
-      "pe": 7.4682946,
+      "pe": 7.6076555,
       "pb": 0.6606008,
       "roe": 0.090129994,
       "der": 21.846,
@@ -1184,13 +1184,13 @@
     },
     "quality": 5.41,
     "growth": 9.84,
-    "value": 82.38,
+    "value": 82.26,
     "momentum": 0.0
   },
   {
     "ticker": "RAJA.JK",
     "fundamentals": {
-      "pe": 14.752115,
+      "pe": 15.254767,
       "pb": 44363.637,
       "roe": 0.21242,
       "der": 116.016,
@@ -1202,13 +1202,13 @@
     },
     "quality": 12.75,
     "growth": 5.7,
-    "value": 3.39,
+    "value": 3.28,
     "momentum": 0.0
   },
   {
     "ticker": "RATU.JK",
     "fundamentals": {
-      "pe": 12.877493,
+      "pe": 12.478604,
       "pb": 90400.0,
       "roe": 0.55656,
       "der": 183.501,
@@ -1220,7 +1220,7 @@
     },
     "quality": 33.39,
     "growth": -2.27,
-    "value": 3.88,
+    "value": 4.01,
     "momentum": 0.0
   },
   {
@@ -1244,7 +1244,7 @@
   {
     "ticker": "SIDO.JK",
     "fundamentals": {
-      "pe": 9.559032,
+      "pe": 9.674633,
       "pb": 3.0211754,
       "roe": 0.30795,
       "der": 0.204,
@@ -1256,13 +1256,13 @@
     },
     "quality": 18.48,
     "growth": 4.53,
-    "value": 21.78,
+    "value": 21.72,
     "momentum": 0.0
   },
   {
     "ticker": "SMGR.JK",
     "fundamentals": {
-      "pe": 17.166426,
+      "pe": 17.11111,
       "pb": 0.2358628,
       "roe": 0.01023,
       "der": 15.701,
@@ -1274,13 +1274,13 @@
     },
     "quality": 0.61,
     "growth": -38.04,
-    "value": 214.9,
+    "value": 214.91,
     "momentum": 0.0
   },
   {
     "ticker": "SMRA.JK",
     "fundamentals": {
-      "pe": 6.961039,
+      "pe": 7.116304,
       "pb": 0.3699067,
       "roe": 0.0657,
       "der": 96.147,
@@ -1292,13 +1292,13 @@
     },
     "quality": 3.94,
     "growth": -30.83,
-    "value": 142.35,
+    "value": 142.2,
     "momentum": 0.0
   },
   {
     "ticker": "SSIA.JK",
     "fundamentals": {
-      "pe": 22.420671,
+      "pe": 23.078426,
       "pb": 0.9463652,
       "roe": 0.060599998,
       "der": 28.441,
@@ -1310,7 +1310,7 @@
     },
     "quality": 3.64,
     "growth": -84.0,
-    "value": 55.06,
+    "value": 55.0,
     "momentum": 0.0
   },
   {
@@ -1388,7 +1388,7 @@
   {
     "ticker": "UNTR.JK",
     "fundamentals": {
-      "pe": 11.005621,
+      "pe": 11.1959505,
       "pb": 0.8550355,
       "roe": 0.074099995,
       "der": 26.614,
@@ -1400,7 +1400,7 @@
     },
     "quality": 4.45,
     "growth": -13.25,
-    "value": 63.02,
+    "value": 62.94,
     "momentum": 0.0
   },
   {

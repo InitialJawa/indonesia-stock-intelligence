@@ -1,21 +1,21 @@
 {
-    "last_update": "2026-12-07 23:12",
+    "last_update": "2026-12-08 21:32",
     "status": "SAFE",
-    "market_health": 65,
-    "opportunity": 55,
-    "risk": 45,
-    "confidence": 60,
-    "capital_deployment": 40,
+    "market_health": 55,
+    "opportunity": 45,
+    "risk": 60,
+    "confidence": 50,
+    "capital_deployment": 25,
     "action": "WAIT",
-    "rationale": "Skor gap di level 40.6 dengan tren 5 hari menyusut -2 menunjukkan konsentrasi kualitas terbatas. Breadth sangat tipis dengan hanya 1 saham di atas 70 dan 7 saham di bawah 40. Seluruh saham di watchlist mengalami volume sepi di bawah 1.0x (0.3x-0.9x) secara konsisten, mengonfirmasi ketiadaan likuiditas institusional yang masuk. Walaupun faktor Growth memimpin di 80.0, Quality tertinggal di 60.0. Tanpa partisipasi volume yang valid, risiko jebakan likuiditas tinggi. Modal dipertahankan dan menunggu konfirmasi volume.",
-    "detail_message": "Skor gap di level 40.6 dengan tren 5 hari menyusut -2 menunjukkan konsentrasi kualitas terbatas. Breadth sangat tipis dengan hanya 1 saham di atas 70 dan 7 saham di bawah 40. Seluruh saham di watchlist mengalami volume sepi di bawah 1.0x (0.3x-0.9x) secara konsisten, mengonfirmasi ketiadaan likuiditas institusional yang masuk. Walaupun faktor Growth memimpin di 80.0, Quality tertinggal di 60.0. Tanpa partisipasi volume yang valid, risiko jebakan likuiditas tinggi. Modal dipertahankan dan menunggu konfirmasi volume.",
+    "rationale": "Score gap tetap lebar di 40.6 dengan breadth lemah (hanya 1 saham di atas 70). Volume seluruh watchlist (PTBA, BBNI, INDF, ASII, ITMG) konsisten di bawah rata-rata (0.3x-0.7x) selama 5 hari beruntun, menunjukkan tidak ada likuiditas institusional yang masuk. Faktor Quality tertinggal di 60.0. Probabilitas upside pendek sangat rendah. Modal harus ditahan; jangan alokasikan dana baru pada market yang tidak likuid.",
+    "detail_message": "Score gap tetap lebar di 40.6 dengan breadth lemah (hanya 1 saham di atas 70). Volume seluruh watchlist (PTBA, BBNI, INDF, ASII, ITMG) konsisten di bawah rata-rata (0.3x-0.7x) selama 5 hari beruntun, menunjukkan tidak ada likuiditas institusional yang masuk. Faktor Quality tertinggal di 60.0. Probabilitas upside pendek sangat rendah. Modal harus ditahan; jangan alokasikan dana baru pada market yang tidak likuid.",
     "anomalies": [],
     "radar_context": {
         "production_config": "Config F",
         "top5_avg_score": 66.8,
         "bot5_avg_score": 26.2,
         "score_gap": 40.6,
-        "score_gap_5d_change": -2,
+        "score_gap_5d_change": 0,
         "breadth_above_70": 1,
         "breadth_above_60": 7,
         "breadth_below_40": 7,
@@ -27,10 +27,10 @@
         "watchlist_count": 5
     },
     "volume_details": [
-        "PTBA.JK: Volume 0.7x (Sepi)",
-        "BBNI.JK: Volume 0.3x (Sepi)",
+        "PTBA.JK: Volume 0.5x (Sepi)",
+        "BBNI.JK: Volume 0.4x (Sepi)",
         "INDF.JK: Volume 0.7x (Sepi)",
-        "ASII.JK: Volume 0.9x (Sepi)",
-        "ITMG.JK: Volume 0.6x (Sepi)"
+        "ASII.JK: Volume 0.3x (Sepi)",
+        "ITMG.JK: Volume 0.4x (Sepi)"
     ]
 }

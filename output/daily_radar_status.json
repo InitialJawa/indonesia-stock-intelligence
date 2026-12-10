@@ -1,14 +1,14 @@
 {
-    "last_update": "2026-12-08 21:32",
+    "last_update": "2026-12-10 00:19",
     "status": "SAFE",
     "market_health": 55,
-    "opportunity": 45,
-    "risk": 60,
+    "opportunity": 40,
+    "risk": 65,
     "confidence": 50,
-    "capital_deployment": 25,
+    "capital_deployment": 20,
     "action": "WAIT",
-    "rationale": "Score gap tetap lebar di 40.6 dengan breadth lemah (hanya 1 saham di atas 70). Volume seluruh watchlist (PTBA, BBNI, INDF, ASII, ITMG) konsisten di bawah rata-rata (0.3x-0.7x) selama 5 hari beruntun, menunjukkan tidak ada likuiditas institusional yang masuk. Faktor Quality tertinggal di 60.0. Probabilitas upside pendek sangat rendah. Modal harus ditahan; jangan alokasikan dana baru pada market yang tidak likuid.",
-    "detail_message": "Score gap tetap lebar di 40.6 dengan breadth lemah (hanya 1 saham di atas 70). Volume seluruh watchlist (PTBA, BBNI, INDF, ASII, ITMG) konsisten di bawah rata-rata (0.3x-0.7x) selama 5 hari beruntun, menunjukkan tidak ada likuiditas institusional yang masuk. Faktor Quality tertinggal di 60.0. Probabilitas upside pendek sangat rendah. Modal harus ditahan; jangan alokasikan dana baru pada market yang tidak likuid.",
+    "rationale": "Score gap tetap lebar di 40.6 dengan breadth lemah (hanya 1 saham di atas 70). Volume seluruh watchlist (PTBA, BBNI, INDF, ASII, ITMG) konsisten di bawah rata-rata (0.3x-0.7x) selama 5 hari berturut-turut, menunjukkan ketiadaan partisipasi institusional riil. Faktor Growth mendominasi di 80.0 namun Quality tertinggal di 60.0. Tanpa likuiditas dan konfirmasi volume, probabilitas upside tidak sebanding dengan risiko trap. Modal ditahan.",
+    "detail_message": "Score gap tetap lebar di 40.6 dengan breadth lemah (hanya 1 saham di atas 70). Volume seluruh watchlist (PTBA, BBNI, INDF, ASII, ITMG) konsisten di bawah rata-rata (0.3x-0.7x) selama 5 hari berturut-turut, menunjukkan ketiadaan partisipasi institusional riil. Faktor Growth mendominasi di 80.0 namun Quality tertinggal di 60.0. Tanpa likuiditas dan konfirmasi volume, probabilitas upside tidak sebanding dengan risiko trap. Modal ditahan.",
     "anomalies": [],
     "radar_context": {
         "production_config": "Config F",
@@ -27,10 +27,10 @@
         "watchlist_count": 5
     },
     "volume_details": [
-        "PTBA.JK: Volume 0.5x (Sepi)",
-        "BBNI.JK: Volume 0.4x (Sepi)",
-        "INDF.JK: Volume 0.7x (Sepi)",
-        "ASII.JK: Volume 0.3x (Sepi)",
+        "PTBA.JK: Volume 0.4x (Sepi)",
+        "BBNI.JK: Volume 0.6x (Sepi)",
+        "INDF.JK: Volume 0.4x (Sepi)",
+        "ASII.JK: Volume 0.7x (Sepi)",
         "ITMG.JK: Volume 0.4x (Sepi)"
     ]
 }

@@ -1,12 +1,12 @@
 {
   "ihsg": {
-    "price": 5194.49,
-    "change_pct": -2.22,
-    "timestamp": "2026-12-15 07:01:34 WIB"
+    "price": 5170.5,
+    "change_pct": -0.46,
+    "timestamp": "2026-12-16 02:43:10 WIB"
   },
   "usdidr": {
-    "price": 18400.0,
-    "change_pct": 0.14,
-    "timestamp": "2026-12-15 07:01:34 WIB"
+    "price": 18328.0,
+    "change_pct": -0.39,
+    "timestamp": "2026-12-16 02:43:10 WIB"
   }
 }

@@ -1,21 +1,21 @@
 {
-    "last_update": "2026-12-15 06:58",
+    "last_update": "2026-12-16 04:31",
     "status": "SAFE",
     "market_health": 65,
-    "opportunity": 70,
-    "risk": 40,
+    "opportunity": 60,
+    "risk": 45,
     "confidence": 68,
-    "capital_deployment": 60,
-    "action": "ACCUMULATE",
-    "rationale": "Score gap lebar di 40.6 menunjukkan selektivitas tinggi. Breadth di atas 70 sangat tipis (hanya 1 saham), mengindikasikan ketiadaan partisipasi masif. Volume watchlist didominasi kondisi sepi (PTBA, INDF, ASII, ITMG di bawah 1.0x), mencerminkan kurangnya likuiditas institusional agresif. Faktor Growth mendominasi di 80.0, namun Quality tertinggal di 60.0. Perubahan 5 hari terakhir menunjukkan konsistensi volume sepi tanpa anomali lonjakan. Probabilitas mendukung akumulasi terukur pada aset berkualitas, namun batasi eksposur modal demi perlindungan dari risiko likuiditas tipis.",
-    "detail_message": "Score gap lebar di 40.6 menunjukkan selektivitas tinggi. Breadth di atas 70 sangat tipis (hanya 1 saham), mengindikasikan ketiadaan partisipasi masif. Volume watchlist didominasi kondisi sepi (PTBA, INDF, ASII, ITMG di bawah 1.0x), mencerminkan kurangnya likuiditas institusional agresif. Faktor Growth mendominasi di 80.0, namun Quality tertinggal di 60.0. Perubahan 5 hari terakhir menunjukkan konsistensi volume sepi tanpa anomali lonjakan. Probabilitas mendukung akumulasi terukur pada aset berkualitas, namun batasi eksposur modal demi perlindungan dari risiko likuiditas tipis.",
+    "capital_deployment": 40,
+    "action": "WAIT",
+    "rationale": "Score gap tetap lebar di 40.6 dengan breadth di atas 70 yang sangat tipis (hanya 1 saham) menunjukkan likuiditas terpusat secara tidak sehat. Volume seluruh watchlist terkontraksi parah ke kisaran 0.2x-0.5x, mengonfirmasi tidak ada partisipasi institusional riil. Meskipun faktor Growth memimpin di 80.0, volume yang kering melumpuhkan probabilitas eksekusi. Risiko liquidity trap meningkat dibanding 5 hari lalu saat volume masih moderat. Modal harus ditahan; jangan deploy modal ke pasar yang mati suri.",
+    "detail_message": "Score gap tetap lebar di 40.6 dengan breadth di atas 70 yang sangat tipis (hanya 1 saham) menunjukkan likuiditas terpusat secara tidak sehat. Volume seluruh watchlist terkontraksi parah ke kisaran 0.2x-0.5x, mengonfirmasi tidak ada partisipasi institusional riil. Meskipun faktor Growth memimpin di 80.0, volume yang kering melumpuhkan probabilitas eksekusi. Risiko liquidity trap meningkat dibanding 5 hari lalu saat volume masih moderat. Modal harus ditahan; jangan deploy modal ke pasar yang mati suri.",
     "anomalies": [],
     "radar_context": {
         "production_config": "Config F",
         "top5_avg_score": 66.8,
         "bot5_avg_score": 26.2,
         "score_gap": 40.6,
-        "score_gap_5d_change": 2,
+        "score_gap_5d_change": -2,
         "breadth_above_70": 1,
         "breadth_above_60": 7,
         "breadth_below_40": 7,
@@ -27,10 +27,10 @@
         "watchlist_count": 5
     },
     "volume_details": [
-        "PTBA.JK: Volume 0.6x (Sepi)",
-        "BBNI.JK: Volume 1.0x (Wajar)",
-        "INDF.JK: Volume 0.3x (Sepi)",
+        "PTBA.JK: Volume 0.2x (Sepi)",
+        "BBNI.JK: Volume 0.5x (Sepi)",
+        "INDF.JK: Volume 0.2x (Sepi)",
         "ASII.JK: Volume 0.3x (Sepi)",
-        "ITMG.JK: Volume 1.0x (Sepi)"
+        "ITMG.JK: Volume 0.2x (Sepi)"
     ]
 }

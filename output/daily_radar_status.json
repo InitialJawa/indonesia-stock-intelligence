@@ -1,21 +1,21 @@
 {
-    "last_update": "2026-12-17 16:00",
+    "last_update": "2026-12-18 15:56",
     "status": "SAFE",
-    "market_health": 65,
+    "market_health": 68,
     "opportunity": 70,
-    "risk": 40,
-    "confidence": 68,
+    "risk": 35,
+    "confidence": 65,
     "capital_deployment": 60,
     "action": "ACCUMULATE",
-    "rationale": "Score gap lebar di angka 40.6 dengan tren 5 hari datar menandakan polarisasi pasar yang konsisten. Breadth masih lemah dengan hanya 1 saham di atas 70 dan 7 saham di bawah 40, menunjukkan risiko selektivitas tinggi. Volume watchlist didominasi kondisi sepi (4 dari 5 saham di bawah normal), kecuali BBNI. Faktor Growth mendominasi di 80.0, namun Quality tertinggal di 60.0. Modal dialokasikan secara selektif pada aset dengan likuiditas wajar dan probabilitas tinggi, hindari akumulasi agresif pada volume tipis untuk melindungi modal.",
-    "detail_message": "Score gap lebar di angka 40.6 dengan tren 5 hari datar menandakan polarisasi pasar yang konsisten. Breadth masih lemah dengan hanya 1 saham di atas 70 dan 7 saham di bawah 40, menunjukkan risiko selektivitas tinggi. Volume watchlist didominasi kondisi sepi (4 dari 5 saham di bawah normal), kecuali BBNI. Faktor Growth mendominasi di 80.0, namun Quality tertinggal di 60.0. Modal dialokasikan secara selektif pada aset dengan likuiditas wajar dan probabilitas tinggi, hindari akumulasi agresif pada volume tipis untuk melindungi modal.",
+    "rationale": "Score gap melebar ke 40,6 (naik 6 poin dlm 5 hari) menunjukkan polarisasi kualitas. Breadth sangat tipis dengan hanya 1 saham >70 dan 7 saham <40, menegaskan ketiadaan partisipasi luas. Namun, rotasi volume watchlist membaik (hanya 1 sepi, sisanya wajar). Faktor Growth mendominasi di 80,0. Alokasi modal dinaikkan secara selektif pada aset bernilai wajar, namun tetap batasi eksposur agresif karena risiko distribusi masih tinggi.",
+    "detail_message": "Score gap melebar ke 40,6 (naik 6 poin dlm 5 hari) menunjukkan polarisasi kualitas. Breadth sangat tipis dengan hanya 1 saham >70 dan 7 saham <40, menegaskan ketiadaan partisipasi luas. Namun, rotasi volume watchlist membaik (hanya 1 sepi, sisanya wajar). Faktor Growth mendominasi di 80,0. Alokasi modal dinaikkan secara selektif pada aset bernilai wajar, namun tetap batasi eksposur agresif karena risiko distribusi masih tinggi.",
     "anomalies": [],
     "radar_context": {
         "production_config": "Config F",
         "top5_avg_score": 66.8,
         "bot5_avg_score": 26.2,
         "score_gap": 40.6,
-        "score_gap_5d_change": 0,
+        "score_gap_5d_change": 6,
         "breadth_above_70": 1,
         "breadth_above_60": 7,
         "breadth_below_40": 7,
@@ -27,10 +27,10 @@
         "watchlist_count": 5
     },
     "volume_details": [
-        "PTBA.JK: Volume 0.5x (Sepi)",
-        "BBNI.JK: Volume 1.4x (Wajar)",
-        "INDF.JK: Volume 0.4x (Sepi)",
-        "ASII.JK: Volume 0.8x (Sepi)",
-        "ITMG.JK: Volume 0.7x (Sepi)"
+        "PTBA.JK: Volume 0.7x (Sepi)",
+        "BBNI.JK: Volume 1.6x (Wajar)",
+        "INDF.JK: Volume 1.1x (Wajar)",
+        "ASII.JK: Volume 1.4x (Wajar)",
+        "ITMG.JK: Volume 1.4x (Wajar)"
     ]
 }

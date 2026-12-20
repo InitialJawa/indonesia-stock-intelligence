@@ -1156,15 +1156,15 @@
     "fundamentals": {
       "pe": 42.55748,
       "pb": 78148.15,
-      "roe": 0.11533,
-      "der": 258.845,
+      "roe": 0.50206,
+      "der": 165.148,
       "net_margin": 0.0,
-      "operating_margin": 0.05653,
-      "free_cash_flow": -335323744.0,
+      "operating_margin": 0.06783,
+      "free_cash_flow": -99899000.0,
       "revenue_growth": 0,
       "earnings_growth": 0
     },
-    "quality": 6.92,
+    "quality": 30.12,
     "growth": 0.0,
     "value": 1.18,
     "momentum": 0.0
@@ -1406,7 +1406,7 @@
   {
     "ticker": "WIFI.JK",
     "fundamentals": {
-      "pe": 7.3636174,
+      "pe": 7.4159184,
       "pb": 0.48555642,
       "roe": 0.109680004,
       "der": 127.438,
@@ -1418,7 +1418,7 @@
     },
     "quality": 6.58,
     "growth": 0.0,
-    "value": 109.76,
+    "value": 109.72,
     "momentum": 0.0
   }
 ]

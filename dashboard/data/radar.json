@@ -1,21 +1,21 @@
 {
-    "last_update": "2026-12-20 15:25",
+    "last_update": "2026-12-21 19:22",
     "status": "SAFE",
-    "market_health": 72,
-    "opportunity": 78,
-    "risk": 34,
-    "confidence": 69,
-    "capital_deployment": 70,
-    "action": "ACCUMULATE",
-    "rationale": "Score gap melebar ke 40.6 (naik 6 poin dari tren 5 hari) menunjukkan polarisasi sehat. Market breadth di atas 60 membaik (7 emiten) meski yang di atas 70 masih tipis (1 emiten). Faktor Growth mendominasi di 80.0, didukung Quality di 60.0. Volume watchlist relatif stabil dengan PTBA masih sepi (0.7x) namun BBNI, INDF, ASII, dan ITMG berada di level wajar. Risiko masih terkendali dan probabilitas mendukung ekspansi modal terukur. Alokasi modal dinaikkan ke 70% secara bertahap.",
-    "detail_message": "Score gap melebar ke 40.6 (naik 6 poin dari tren 5 hari) menunjukkan polarisasi sehat. Market breadth di atas 60 membaik (7 emiten) meski yang di atas 70 masih tipis (1 emiten). Faktor Growth mendominasi di 80.0, didukung Quality di 60.0. Volume watchlist relatif stabil dengan PTBA masih sepi (0.7x) namun BBNI, INDF, ASII, dan ITMG berada di level wajar. Risiko masih terkendali dan probabilitas mendukung ekspansi modal terukur. Alokasi modal dinaikkan ke 70% secara bertahap.",
+    "market_health": 65,
+    "opportunity": 68,
+    "risk": 45,
+    "confidence": 62,
+    "capital_deployment": 40,
+    "action": "HOLD",
+    "rationale": "Score gap 40.6 menunjukkan polarisasi tinggi, namun breadth sangat lemah dengan hanya 1 saham di atas 70 dan 7 saham di bawah 40. Faktor Growth mendominasi di 80.0, tetapi Quality tertinggal di 60.0. Volume 4 dari 5 saham watchlist (PTBA, INDF, ASII, ITMG) berada di kisaran 0.3x-0.7x (sepi), menunjukkan minimnya partisipasi institusional dan likuiditas yang menyusut dibanding stabilitas volume 5 hari sebelumnya. Perubahan 5D gap bernilai 0 menegaskan ketiadaan momentum makro baru. Risk/reward tidak mendukung penambahan modal agresif. Pertahankan modal eksisting dan wait and see.",
+    "detail_message": "Score gap 40.6 menunjukkan polarisasi tinggi, namun breadth sangat lemah dengan hanya 1 saham di atas 70 dan 7 saham di bawah 40. Faktor Growth mendominasi di 80.0, tetapi Quality tertinggal di 60.0. Volume 4 dari 5 saham watchlist (PTBA, INDF, ASII, ITMG) berada di kisaran 0.3x-0.7x (sepi), menunjukkan minimnya partisipasi institusional dan likuiditas yang menyusut dibanding stabilitas volume 5 hari sebelumnya. Perubahan 5D gap bernilai 0 menegaskan ketiadaan momentum makro baru. Risk/reward tidak mendukung penambahan modal agresif. Pertahankan modal eksisting dan wait and see.",
     "anomalies": [],
     "radar_context": {
         "production_config": "Config F",
         "top5_avg_score": 66.8,
         "bot5_avg_score": 26.2,
         "score_gap": 40.6,
-        "score_gap_5d_change": 6,
+        "score_gap_5d_change": 0,
         "breadth_above_70": 1,
         "breadth_above_60": 7,
         "breadth_below_40": 7,
@@ -27,10 +27,10 @@
         "watchlist_count": 5
     },
     "volume_details": [
-        "PTBA.JK: Volume 0.7x (Sepi)",
-        "BBNI.JK: Volume 1.6x (Wajar)",
-        "INDF.JK: Volume 1.1x (Wajar)",
-        "ASII.JK: Volume 1.4x (Wajar)",
-        "ITMG.JK: Volume 1.4x (Wajar)"
+        "PTBA.JK: Volume 0.3x (Sepi)",
+        "BBNI.JK: Volume 1.2x (Wajar)",
+        "INDF.JK: Volume 0.6x (Sepi)",
+        "ASII.JK: Volume 0.7x (Sepi)",
+        "ITMG.JK: Volume 0.5x (Sepi)"
     ]
 }

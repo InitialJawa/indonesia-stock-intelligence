@@ -1,14 +1,14 @@
 {
-    "last_update": "2026-12-23 16:51",
+    "last_update": "2026-12-24 16:46",
     "status": "SAFE",
     "market_health": 72,
     "opportunity": 78,
     "risk": 34,
     "confidence": 69,
-    "capital_deployment": 60,
+    "capital_deployment": 70,
     "action": "ACCUMULATE",
-    "rationale": "Score gap lebar di 40.6 meskipun turun 6 poin dalam 5 hari, menunjukkan polarisasi sehat. Market breadth lemah (hanya 1 emiten >70, 7 emiten <40), namun faktor Growth mendominasi kuat di 80.0. Volume didominasi sepi di sebagian besar watchlist, terkecuali lonjakan anomali pada ITMG.JK (2.6x). Mengingat likuiditas menyusut dalam 3 hari terakhir, risiko likuiditas meningkat. Modal dialokasikan terbatas untuk akumulasi selektif pada aset bervolume wajar.",
-    "detail_message": "Score gap lebar di 40.6 meskipun turun 6 poin dalam 5 hari, menunjukkan polarisasi sehat. Market breadth lemah (hanya 1 emiten >70, 7 emiten <40), namun faktor Growth mendominasi kuat di 80.0. Volume didominasi sepi di sebagian besar watchlist, terkecuali lonjakan anomali pada ITMG.JK (2.6x). Mengingat likuiditas menyusut dalam 3 hari terakhir, risiko likuiditas meningkat. Modal dialokasikan terbatas untuk akumulasi selektif pada aset bervolume wajar.",
+    "rationale": "Score gap menyempit 6 poin ke 40.6, mengindikasikan pelemahan struktur breadth dengan hanya 1 saham di atas 70 dan 7 di bawah 40. Faktor Growth mendominasi di 80.0 sementara Quality tertinggal di 60.0. Volume mayoritas watchlist sepi (PTBA, BBNI, INDF), kecuali ITMG yang mengalami lonjakan ekstrem 2.6x secara konsisten dalam 2 hari terakhir. Risiko likuiditas dan divergensi volume meningkat. Alokasi modal dibatasi pada akumulasi selektif di aset dengan konfirmasi volume.",
+    "detail_message": "Score gap menyempit 6 poin ke 40.6, mengindikasikan pelemahan struktur breadth dengan hanya 1 saham di atas 70 dan 7 di bawah 40. Faktor Growth mendominasi di 80.0 sementara Quality tertinggal di 60.0. Volume mayoritas watchlist sepi (PTBA, BBNI, INDF), kecuali ITMG yang mengalami lonjakan ekstrem 2.6x secara konsisten dalam 2 hari terakhir. Risiko likuiditas dan divergensi volume meningkat. Alokasi modal dibatasi pada akumulasi selektif di aset dengan konfirmasi volume.",
     "anomalies": [],
     "radar_context": {
         "production_config": "Config F",

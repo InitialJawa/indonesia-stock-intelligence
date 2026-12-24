@@ -92,7 +92,7 @@
   {
     "ticker": "AMMN.JK",
     "fundamentals": {
-      "pe": 11.513956,
+      "pe": 11.578742,
       "pb": 41882.35,
       "roe": 0.23271,
       "der": 88.94,
@@ -104,13 +104,13 @@
     },
     "quality": 13.96,
     "growth": 0.0,
-    "value": 4.34,
+    "value": 4.32,
     "momentum": 0.0
   },
   {
     "ticker": "AMRT.JK",
     "fundamentals": {
-      "pe": 12.803871,
+      "pe": 12.80236,
       "pb": 2.4531693,
       "roe": 0.19354999,
       "der": 10.139,
@@ -380,7 +380,7 @@
   {
     "ticker": "CBDK.JK",
     "fundamentals": {
-      "pe": 7.0435586,
+      "pe": 6.8730593,
       "pb": 1.2031732,
       "roe": 0.14809,
       "der": 1.471,
@@ -392,7 +392,7 @@
     },
     "quality": 8.89,
     "growth": 0.0,
-    "value": 48.66,
+    "value": 48.83,
     "momentum": 0.0
   },
   {
@@ -506,7 +506,7 @@
   {
     "ticker": "ELSA.JK",
     "fundamentals": {
-      "pe": 5.014207,
+      "pe": 4.930561,
       "pb": 0.77281946,
       "roe": 0.16155,
       "der": 6.584,
@@ -518,7 +518,7 @@
     },
     "quality": 9.69,
     "growth": 0.0,
-    "value": 74.67,
+    "value": 74.84,
     "momentum": 0.0
   },
   {
@@ -614,7 +614,7 @@
   {
     "ticker": "GGRM.JK",
     "fundamentals": {
-      "pe": 6.4434733,
+      "pe": 6.501519,
       "pb": 0.48872483,
       "roe": 0.07791,
       "der": 0.0,
@@ -626,7 +626,7 @@
     },
     "quality": 4.67,
     "growth": 0.0,
-    "value": 110.07,
+    "value": 110.0,
     "momentum": 0.0
   },
   {
@@ -776,7 +776,7 @@
   {
     "ticker": "INKP.JK",
     "fundamentals": {
-      "pe": 3.1059256,
+      "pe": 3.1059422,
       "pb": 4320.06,
       "roe": 0.083900005,
       "der": 72.964,
@@ -1388,7 +1388,7 @@
   {
     "ticker": "UNTR.JK",
     "fundamentals": {
-      "pe": 11.378184,
+      "pe": 11.378132,
       "pb": 0.86895263,
       "roe": 0.074099995,
       "der": 26.614,

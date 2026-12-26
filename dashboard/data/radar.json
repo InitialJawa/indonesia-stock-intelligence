@@ -1,5 +1,5 @@
 {
-    "last_update": "2026-12-25 16:47",
+    "last_update": "2026-12-26 15:51",
     "status": "SAFE",
     "market_health": 72,
     "opportunity": 78,
@@ -7,8 +7,8 @@
     "confidence": 69,
     "capital_deployment": 70,
     "action": "ACCUMULATE",
-    "rationale": "Score gap tetap lebar di angka 40.6 dengan gap 5 hari terakhir nol, menunjukkan konsistensi struktural. Faktor pertumbuhan mendominasi secara agresif pada skor 80.0. Breadth market menunjukkan pelemahan di bawah 40 (7 emiten) namun tertopang oleh kekuatan growth. Volume mayoritas watchlist sepi (PTBA, BBNI, INDF) dengan satu anomali lonjakan pada ITMG (2.6x), mengindikasikan akumulasi selektif. Risiko modal terkendali karena volatilitas rendah dan tidak ada indikasi distribusi sistemik. Probabilitas mendukung penambahan alokasi secara bertahap pada aset dengan momentum terkonfirmasi.",
-    "detail_message": "Score gap tetap lebar di angka 40.6 dengan gap 5 hari terakhir nol, menunjukkan konsistensi struktural. Faktor pertumbuhan mendominasi secara agresif pada skor 80.0. Breadth market menunjukkan pelemahan di bawah 40 (7 emiten) namun tertopang oleh kekuatan growth. Volume mayoritas watchlist sepi (PTBA, BBNI, INDF) dengan satu anomali lonjakan pada ITMG (2.6x), mengindikasikan akumulasi selektif. Risiko modal terkendali karena volatilitas rendah dan tidak ada indikasi distribusi sistemik. Probabilitas mendukung penambahan alokasi secara bertahap pada aset dengan momentum terkonfirmasi.",
+    "rationale": "Score gap tetap lebar di 40.6 dengan top 5 average 66.8, menunjukkan polarisasi sehat. Market breadth masih tipis (hanya 1 saham di atas 70) dan 4 dari 5 saham watchlist bervolume sepi (0.5x-0.7x), namun ITMG menunjukkan anomali lonjakan volume 2.6x. Faktor Growth mendominasi di 80.0 sementara Quality tertinggal di 60.0. Tidak ada perubahan struktur dibanding 5 hari terakhir (gap 5d change 0). Probabilitas mendukung akumulasi selektif pada aset bervolume tinggi, sementara modal pada aset sepi harus dijaga ketat.",
+    "detail_message": "Score gap tetap lebar di 40.6 dengan top 5 average 66.8, menunjukkan polarisasi sehat. Market breadth masih tipis (hanya 1 saham di atas 70) dan 4 dari 5 saham watchlist bervolume sepi (0.5x-0.7x), namun ITMG menunjukkan anomali lonjakan volume 2.6x. Faktor Growth mendominasi di 80.0 sementara Quality tertinggal di 60.0. Tidak ada perubahan struktur dibanding 5 hari terakhir (gap 5d change 0). Probabilitas mendukung akumulasi selektif pada aset bervolume tinggi, sementara modal pada aset sepi harus dijaga ketat.",
     "anomalies": [],
     "radar_context": {
         "production_config": "Config F",

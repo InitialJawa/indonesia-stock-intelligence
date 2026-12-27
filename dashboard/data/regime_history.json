@@ -1,5 +1,13 @@
 [
   {
+    "date": "2026-12-27",
+    "regime": "RISK ON",
+    "action": "AKUMULASI",
+    "ihsg_close": 5189.21,
+    "change_pct": 0.05,
+    "note": "IHSG 5189 (menguat terbatas, +0.05%); score gap 41 (sangat timpang); 7/5 saham >60"
+  },
+  {
     "date": "2026-12-26",
     "regime": "RISK ON",
     "action": "AKUMULASI",
@@ -230,13 +238,5 @@
     "ihsg_close": 5241.59,
     "change_pct": 0.49,
     "note": "IHSG 5242 (menguat terbatas, +0.49%); score gap 41 (sangat timpang); 7/5 saham >60"
-  },
-  {
-    "date": "2026-11-25",
-    "regime": "RISK ON",
-    "action": "AKUMULASI",
-    "ihsg_close": 5215.85,
-    "change_pct": 1.35,
-    "note": "IHSG 5216 (menguat moderat, +1.35%); score gap 41 (sangat timpang); 7/5 saham >60"
   }
 ]

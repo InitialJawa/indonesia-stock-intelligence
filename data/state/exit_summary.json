@@ -1,9 +1,9 @@
 {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "universe_size": 80,
-  "Healthy": 4,
+  "Healthy": 6,
   "Exit Watch": 15,
   "Weakening": 2,
-  "Exit Risk": 31,
-  "Exit": 28
+  "Exit Risk": 28,
+  "Exit": 29
 }
